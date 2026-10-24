@@ -9,9 +9,21 @@ extension PlayThroughTests {
         shot(name)
     }
 
+    /// Opens a game card that may be further down the (lazy) hub grid.
+    func openB(_ gameName: String, shotName: String? = nil) {
+        let card = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", gameName)).firstMatch
+        var tries = 0
+        while !card.waitForExistence(timeout: 1) && tries < 8 {
+            app.swipeUp(velocity: .slow)
+            tries += 1
+        }
+        if let shotName { shotB(shotName) }
+        open(gameName)
+    }
+
     func testABC() {
         launch(players: ["Mia", "Leo", "Sam"])
-        open(t("Name Place Animal", "ABC Lima Dasar"))
+        openB(t("Name Place Animal", "ABC Lima Dasar"))
         shotB("abc_1_setup")
         tap("3")
         start()
@@ -38,7 +50,7 @@ extension PlayThroughTests {
 
     func testKategoriKilat() {
         launch(players: ["Mia", "Leo", "Sam"])
-        open(t("Category Blitz", "Kategori Kilat"))
+        openB(t("Category Blitz", "Kategori Kilat"))
         shotB("kilat_1_setup")
         tap(t("12 sec", "12 dtk"))
         tap("3")
@@ -61,7 +73,7 @@ extension PlayThroughTests {
 
     func testTrivia() {
         launch(players: ["Mia", "Leo", "Sam"])
-        open("Trivia")
+        openB("Trivia")
         tap(t("Mixed", "Campur"))
         shotB("trivia_1_setup")
         start()
@@ -76,5 +88,25 @@ extension PlayThroughTests {
         }
         XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
         shotB("trivia_4_result")
+    }
+
+    func testTruthOrDare() {
+        launch(players: ["Mia", "Leo", "Sam"])
+        openB(t("Truth or Dare", "Jujur atau Tantangan"), shotName: "tod_0_hub")
+        tap(t("Couples", "Pasangan"))
+        tap("2")
+        shotB("tod_1_setup")
+        start()
+        for turn in 0..<6 {
+            if turn == 0 { shotB("tod_2_choose") }
+            tap(turn % 2 == 0 ? t("Truth", "Jujur") : t("Dare", "Tantangan"))
+            if turn == 1 {
+                tap(t("Swap card (2 left)", "Ganti kartu (sisa 2)"))
+                shotB("tod_3_card")
+            }
+            tap(turn % 2 == 0 ? t("ANSWERED · +1", "SUDAH JAWAB · +1") : t("DONE IT · +2", "SUDAH · +2"))
+        }
+        XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
+        shotB("tod_4_result")
     }
 }

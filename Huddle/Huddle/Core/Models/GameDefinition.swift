@@ -53,5 +53,8 @@ struct GameDefinition: Identifiable, Sendable {
         GameDefinition(id: "trivia", names: ("Trivia", "Trivia"),
                        blurbs: ("Quiz night: buzz in, learn something", "Kuis seru: rebutan jawab, tambah wawasan"),
                        accentColor: HuddleColors.trivia, playerRange: 2...12, art: nil, symbol: "lightbulb.fill"),
+        GameDefinition(id: "truthordare", names: ("Truth or Dare", "Jujur atau Tantangan"),
+                       blurbs: ("Tell the truth or take the dare", "Jawab jujur atau terima tantangan"),
+                       accentColor: HuddleColors.truthOrDare, playerRange: 2...12, art: nil, symbol: "flame.fill"),
     ]
 }

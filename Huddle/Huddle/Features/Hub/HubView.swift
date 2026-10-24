@@ -14,6 +14,7 @@ import SwiftUI
     let abc = ABCGame()
     let kategoriKilat = KategoriKilatGame()
     let trivia = TriviaGame()
+    let truthOrDare = TruthOrDareGame()
 }
 
 struct HubView: View {
@@ -75,6 +76,7 @@ struct HubView: View {
                     case "abc": ABCCoordinator(game: games.abc)
                     case "kategorikilat": KategoriKilatCoordinator(game: games.kategoriKilat)
                     case "trivia": TriviaCoordinator(game: games.trivia)
+                    case "truthordare": TruthOrDareCoordinator(game: games.truthOrDare)
                     default: TwoLiesCoordinator(game: games.twoLies)
                     }
                 }
