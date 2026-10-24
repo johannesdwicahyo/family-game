@@ -13,6 +13,7 @@ import SwiftUI
     let twoLies = TwoLiesGame()
     let abc = ABCGame()
     let kategoriKilat = KategoriKilatGame()
+    let trivia = TriviaGame()
 }
 
 struct HubView: View {
@@ -73,6 +74,7 @@ struct HubView: View {
                     case "spy": SpyCoordinator(game: games.spy)
                     case "abc": ABCCoordinator(game: games.abc)
                     case "kategorikilat": KategoriKilatCoordinator(game: games.kategoriKilat)
+                    case "trivia": TriviaCoordinator(game: games.trivia)
                     default: TwoLiesCoordinator(game: games.twoLies)
                     }
                 }

@@ -21,6 +21,7 @@
 		15C0E5B6673ACDA0EE1DF078 /* emoji_id.json in Resources */ = {isa = PBXBuildFile; fileRef = B274200732F7BB7C7D5E3811 /* emoji_id.json */; };
 		15D9FD3C02965F73370D49A1 /* MostLikelyToResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62FDAB0E12EC463C4C14AA4B /* MostLikelyToResultView.swift */; };
 		17720F31D6F780B9D6937099 /* KategoriKilatModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BA1EA7003D25784C36C3DFB /* KategoriKilatModel.swift */; };
+		17D28473F40B2FD55F2DB07D /* TriviaGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = F73B637B77E56289BF776D4E /* TriviaGame.swift */; };
 		1824CE315DA99DDC0F14C96E /* RouletteCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 834D8CC3F48E706124469687 /* RouletteCoordinator.swift */; };
 		1AFACD4C276AE9622D41487D /* GameLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C17D379A6A18D3F4FB5E7DB /* GameLogicTests.swift */; };
 		1E2236996139376E3A40BF11 /* MostLikelyToVoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A949A1FE1F80D77AB793D96F /* MostLikelyToVoteView.swift */; };
@@ -32,7 +33,9 @@
 		2C021FFAADCF5BFF011D92D8 /* wrong.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2026B0A72B10688CBC51E41D /* wrong.wav */; };
 		2C64904889A2A26836DE68F9 /* SpyGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8829AF6E798B2DBE160639A /* SpyGame.swift */; };
 		2FD61F0C2E1B294AEA4863ED /* PassScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C71D0EEA640B882AD5CE2C0 /* PassScreen.swift */; };
+		306D7C55F5CACDB79A1D1962 /* TriviaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADFC51BDEF2C2765E78FB318 /* TriviaTests.swift */; };
 		395623D5E8EE4D07588E1E96 /* WhoAmISetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 453D0189FA2BEE9FCA74CE05 /* WhoAmISetupView.swift */; };
+		3B4A2E05BDE78E430FB1AB67 /* trivia_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 2455E86A667228B30AD97D5F /* trivia_en.json */; };
 		3F198E19DA29964928D821A1 /* ImpostorSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933A19223F6587440912A2D8 /* ImpostorSetupView.swift */; };
 		3F82AA6690DAB2F75FD1E74E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A9825CE8FC8FD3612224701 /* SettingsView.swift */; };
 		4084EB8EA2ACB48CAB69BE44 /* kategorikilat_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 3EBB0874DFE062251339AB7E /* kategorikilat_en.json */; };
@@ -46,6 +49,7 @@
 		518C71303DBD0908936690B8 /* MostLikelyToRevealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F730C4325D0E7D2D377D5726 /* MostLikelyToRevealView.swift */; };
 		56EAF62AD2E84986B9D66A01 /* WhoAmITurnResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B3E939BD0CB71C16DB6FC88 /* WhoAmITurnResultView.swift */; };
 		5D7B57C80ED8BBA8DA4F5EAF /* MostLikelyToQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5DE3FAFCFF28BD268BFE1D3 /* MostLikelyToQuestionView.swift */; };
+		5FA6B26BBC251FCD7406B890 /* TriviaModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC3D015AC87BEC99392A3B50 /* TriviaModel.swift */; };
 		5FC492ADC3681407AFBD83BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2052250F94359135F7B5FFF3 /* Assets.xcassets */; };
 		5FFE04C4CF37CDA5F7B2542B /* win.wav in Resources */ = {isa = PBXBuildFile; fileRef = DDF02EBCD9E56FFBFBE697C2 /* win.wav */; };
 		64155FA2B0B2E8B00500E5CB /* RouletteWheelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D00BD9B4CE99E023886D9BB /* RouletteWheelView.swift */; };
@@ -53,6 +57,7 @@
 		6711F9938C18EF19C369A317 /* boom.wav in Resources */ = {isa = PBXBuildFile; fileRef = 18C87D94B9E781E29432F658 /* boom.wav */; };
 		69E966CDC9237FEF7B98B96D /* DebugScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BB9A2D7EB595E75B13A9756 /* DebugScreen.swift */; };
 		6CB128BCCDCECCF638B9303B /* ImpostorGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EDCE1F6A6F3ED4C9747835E /* ImpostorGame.swift */; };
+		6D0F0E9124B012C55EAEFAE5 /* TriviaViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA084A45E9621E225682EBFB /* TriviaViews.swift */; };
 		6E1FB5D9D9B63E524CDE911B /* ImpostorGuessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D19019135109F2745AD2FAB /* ImpostorGuessView.swift */; };
 		778C41E6C8A4FF45FD11E0E4 /* PlayerSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E90C55BBA87BE93BA91F61 /* PlayerSetupView.swift */; };
 		77FA640743B39398B2E43DDB /* PlayThroughGamesB.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F8A26EF252A10BEFCEEB91 /* PlayThroughGamesB.swift */; };
@@ -85,6 +90,7 @@
 		B01BEC56A0A2FD8EF8312CB0 /* spy_id.json in Resources */ = {isa = PBXBuildFile; fileRef = 9BA06B8C36516BFAA0FD39C5 /* spy_id.json */; };
 		B0FFC44153C49AC9AEEB1DE5 /* WhoAmIResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016745EEB53B8399B8A646AD /* WhoAmIResultView.swift */; };
 		B4867DE9737473E6A9E05571 /* RouletteGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554F195BF9CD931B71AD4FFA /* RouletteGame.swift */; };
+		BA23C86F9BFE9FE99C9225BD /* trivia_id.json in Resources */ = {isa = PBXBuildFile; fileRef = 210843AED212F7AB0DF0E11A /* trivia_id.json */; };
 		BA9AF84A87A730A87433784E /* BricolageGrotesque-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = D4924E445E01B90A55D4859B /* BricolageGrotesque-OFL.txt */; };
 		BD27D77CC8F9B5992D7F1672 /* WordCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 074D0E4504A16EA3D8B6B81A /* WordCheck.swift */; };
 		BEBB15DA549798F5F2975F06 /* whoami_id.json in Resources */ = {isa = PBXBuildFile; fileRef = F71A14B9B34554EDAB01DDDF /* whoami_id.json */; };
@@ -155,8 +161,10 @@
 		1F3584AA35AB0D5894ABE121 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		2026B0A72B10688CBC51E41D /* wrong.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = wrong.wav; sourceTree = "<group>"; };
 		2052250F94359135F7B5FFF3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		210843AED212F7AB0DF0E11A /* trivia_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = trivia_id.json; sourceTree = "<group>"; };
 		21473EA5151AFCF0253F5192 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		233BB8669CECE3AA82A1A75D /* PlayThroughTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayThroughTests.swift; sourceTree = "<group>"; };
+		2455E86A667228B30AD97D5F /* trivia_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = trivia_en.json; sourceTree = "<group>"; };
 		271BF231816A242C7289F55E /* HuddleUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HuddleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2AE7A0EE64024549D7B0D8E1 /* twolies_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = twolies_en.json; sourceTree = "<group>"; };
 		2D19019135109F2745AD2FAB /* ImpostorGuessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorGuessView.swift; sourceTree = "<group>"; };
@@ -225,6 +233,7 @@
 		A3EFF12CE41ED96B538E4A93 /* ImpostorVoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorVoteView.swift; sourceTree = "<group>"; };
 		A69A7044852D76CBF45B8162 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
 		A949A1FE1F80D77AB793D96F /* MostLikelyToVoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostLikelyToVoteView.swift; sourceTree = "<group>"; };
+		ADFC51BDEF2C2765E78FB318 /* TriviaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriviaTests.swift; sourceTree = "<group>"; };
 		B274200732F7BB7C7D5E3811 /* emoji_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = emoji_id.json; sourceTree = "<group>"; };
 		B2EC9E7E7EC05E071A8F2FB3 /* EmojiViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiViews.swift; sourceTree = "<group>"; };
 		B3B35016BCB401BEA5122BB9 /* WordBombGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBombGame.swift; sourceTree = "<group>"; };
@@ -251,11 +260,14 @@
 		DE77A096FD954AB5D45912EF /* WhoAmICoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmICoordinator.swift; sourceTree = "<group>"; };
 		E46B546F7FCF36F8EE67136C /* HuddleTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HuddleTypography.swift; sourceTree = "<group>"; };
 		E91E626B62F14CE70EB18C6B /* wordchain_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = wordchain_id.json; sourceTree = "<group>"; };
+		EC3D015AC87BEC99392A3B50 /* TriviaModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriviaModel.swift; sourceTree = "<group>"; };
 		ED175379602A6D5163992A70 /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = id.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		EDD8C66D2BDFAC99722703F6 /* ImpostorData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorData.swift; sourceTree = "<group>"; };
 		F486A970AA466FF1F61302CB /* ImpostorElimRevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorElimRevealView.swift; sourceTree = "<group>"; };
 		F71A14B9B34554EDAB01DDDF /* whoami_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = whoami_id.json; sourceTree = "<group>"; };
 		F730C4325D0E7D2D377D5726 /* MostLikelyToRevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostLikelyToRevealView.swift; sourceTree = "<group>"; };
+		F73B637B77E56289BF776D4E /* TriviaGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriviaGame.swift; sourceTree = "<group>"; };
+		FA084A45E9621E225682EBFB /* TriviaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriviaViews.swift; sourceTree = "<group>"; };
 		FBD3B3E1B3E9BF7EA7412346 /* WordBombResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBombResultView.swift; sourceTree = "<group>"; };
 		FF040C4E25A7C6D32CABB26B /* correct.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = correct.wav; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -369,12 +381,23 @@
 				E294E5FE878042C99E4BF341 /* Roulette */,
 				AA5CE31CE9F8E63DDA8DDC0C /* Settings */,
 				6807B7A190B0B9F90C5ADCAF /* Spy */,
+				50C9230008C39995FD2C87F5 /* Trivia */,
 				F6D608A0740582C173A859B1 /* TwoLies */,
 				E76322AF77D606B724612F89 /* WhoAmI */,
 				8746038DC1D91ECD047BA1C9 /* WordBomb */,
 				46812467299FC5154B982F16 /* WordChain */,
 			);
 			path = Features;
+			sourceTree = "<group>";
+		};
+		50C9230008C39995FD2C87F5 /* Trivia */ = {
+			isa = PBXGroup;
+			children = (
+				F73B637B77E56289BF776D4E /* TriviaGame.swift */,
+				EC3D015AC87BEC99392A3B50 /* TriviaModel.swift */,
+				FA084A45E9621E225682EBFB /* TriviaViews.swift */,
+			);
+			path = Trivia;
 			sourceTree = "<group>";
 		};
 		5A56088FA0FF3C736EC5CF9C /* Models */ = {
@@ -489,6 +512,7 @@
 				751B1A0193EAB9EC83DA261B /* ABCTests.swift */,
 				0C17D379A6A18D3F4FB5E7DB /* GameLogicTests.swift */,
 				01DD85CC40B2464CEB4978B7 /* KategoriKilatTests.swift */,
+				ADFC51BDEF2C2765E78FB318 /* TriviaTests.swift */,
 			);
 			path = HuddleTests;
 			sourceTree = "<group>";
@@ -587,6 +611,8 @@
 				7809CC538C27030D73501527 /* mostlikelyto_id.json */,
 				32F359730574C8980557D941 /* spy_en.json */,
 				9BA06B8C36516BFAA0FD39C5 /* spy_id.json */,
+				2455E86A667228B30AD97D5F /* trivia_en.json */,
+				210843AED212F7AB0DF0E11A /* trivia_id.json */,
 				2AE7A0EE64024549D7B0D8E1 /* twolies_en.json */,
 				867739A95984EC62C605CB92 /* twolies_id.json */,
 				62A31AA0CE83F31B59E48978 /* whoami_en.json */,
@@ -810,6 +836,8 @@
 				B01BEC56A0A2FD8EF8312CB0 /* spy_id.json in Resources */,
 				27EF8B5F73196C95E515DE04 /* start.wav in Resources */,
 				ADFF0E2BA362E27B8ECF53C6 /* tick.wav in Resources */,
+				3B4A2E05BDE78E430FB1AB67 /* trivia_en.json in Resources */,
+				BA23C86F9BFE9FE99C9225BD /* trivia_id.json in Resources */,
 				FA2810EB491441F7929A61C0 /* twolies_en.json in Resources */,
 				0A7325659DC7AF8038E28D26 /* twolies_id.json in Resources */,
 				471714172F0F5E3A9D057FB6 /* whoami_en.json in Resources */,
@@ -842,6 +870,7 @@
 				8EF7F0E15FFD783474EBF4FE /* ABCTests.swift in Sources */,
 				1AFACD4C276AE9622D41487D /* GameLogicTests.swift in Sources */,
 				8CFD2E2BD9589F69FE3415E5 /* KategoriKilatTests.swift in Sources */,
+				306D7C55F5CACDB79A1D1962 /* TriviaTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -906,6 +935,9 @@
 				C84EC64003706FB77F7A8A6E /* SpyViews.swift in Sources */,
 				03DDEA32D41DBC2B8CDB8C6C /* Store.swift in Sources */,
 				27E8A92FE449504A9BF31F30 /* TimerRing.swift in Sources */,
+				17D28473F40B2FD55F2DB07D /* TriviaGame.swift in Sources */,
+				5FA6B26BBC251FCD7406B890 /* TriviaModel.swift in Sources */,
+				6D0F0E9124B012C55EAEFAE5 /* TriviaViews.swift in Sources */,
 				F322DBCC92271DD8C868F000 /* TwoLiesGame.swift in Sources */,
 				9922C1DC28BD9F376D950B57 /* TwoLiesViews.swift in Sources */,
 				E2AD0E565D6ECF9C25D3D11D /* WhoAmICoordinator.swift in Sources */,

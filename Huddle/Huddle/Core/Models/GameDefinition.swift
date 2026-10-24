@@ -50,5 +50,8 @@ struct GameDefinition: Identifiable, Sendable {
         GameDefinition(id: "kategorikilat", names: ("Category Blitz", "Kategori Kilat"),
                        blurbs: ("Name one fast or you're out", "Sebut satu, cepat, atau gugur"),
                        accentColor: HuddleColors.kategoriKilat, playerRange: 2...12, art: nil, symbol: "bolt.fill"),
+        GameDefinition(id: "trivia", names: ("Trivia", "Trivia"),
+                       blurbs: ("Quiz night: buzz in, learn something", "Kuis seru: rebutan jawab, tambah wawasan"),
+                       accentColor: HuddleColors.trivia, playerRange: 2...12, art: nil, symbol: "lightbulb.fill"),
     ]
 }

@@ -58,4 +58,23 @@ extension PlayThroughTests {
         XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
         shotB("kilat_6_result")
     }
+
+    func testTrivia() {
+        launch(players: ["Mia", "Leo", "Sam"])
+        open("Trivia")
+        tap(t("Mixed", "Campur"))
+        shotB("trivia_1_setup")
+        start()
+        for n in 0..<10 {
+            if n == 0 { shotB("trivia_2_question") }
+            tap(["Mia", "Leo", "Sam"][n % 3])
+            app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "A: ")).firstMatch.tap()
+            let next = n == 9 ? t("SEE RESULTS", "LIHAT HASIL") : t("NEXT QUESTION", "SOAL BERIKUTNYA")
+            if !exists(next) { tap(t("Nobody knows — show the answer", "Nggak ada yang tahu — lihat jawaban")) }
+            if n == 0 { shotB("trivia_3_reveal") }
+            tap(next)
+        }
+        XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
+        shotB("trivia_4_result")
+    }
 }
