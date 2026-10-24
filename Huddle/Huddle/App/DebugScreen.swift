@@ -7,6 +7,7 @@ import SwiftUI
 enum DebugScreen: String {
     case hub, settings, impostor, wordbomb, whoami, mostlikelyto, roulette, emoji, wordchain, spy, twolies, result, setup
     case werewolf, taboo, charades
+    case abc, kategorikilat, trivia, truthordare
 
     static let current: DebugScreen? = {
         #if DEBUG
@@ -95,6 +96,20 @@ enum DebugScreen: String {
             g.charades.send(.begin)
             g.charades.seconds = 600
             g.charades.deadline = Date().addingTimeInterval(600)
+        case .abc:
+            g.abc.send(.start(names: names))
+            g.abc.send(.count(total: 11))
+            g.abc.send(.startWriting(at: Date().addingTimeInterval(600)))
+        case .kategorikilat:
+            g.kategoriKilat.send(.start(names: names, category: g.kategoriKilat.nextCategory()))
+            g.kategoriKilat.send(.go(at: Date().addingTimeInterval(600)))
+            g.kategoriKilat.send(.answered(at: Date().addingTimeInterval(600)))
+        case .trivia:
+            g.trivia.start(names: names)
+            g.trivia.send(.pick(1))
+        case .truthordare:
+            g.truthOrDare.send(.start(names: names))
+            g.truthOrDare.choose(.dare)
         case .result:
             g.emoji.start(names: names)
             g.emoji.scores = [9, 14, 6, 11, 4]

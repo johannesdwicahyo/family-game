@@ -53,5 +53,17 @@ struct GameDefinition: Identifiable, Sendable {
         GameDefinition(id: "charades", names: ("Charades", "Tebak Gaya"),
                        blurbs: ("Act it out, not a word allowed", "Peragakan tanpa bersuara"),
                        accentColor: HuddleColors.charades, playerRange: 4...12, art: nil, symbol: "figure.wave"),
+        GameDefinition(id: "abc", names: ("Name Place Animal", "ABC Lima Dasar"),
+                       blurbs: ("Fingers pick a letter, pens race the clock", "Jari menentukan huruf, pulpen berpacu"),
+                       accentColor: HuddleColors.abc, playerRange: 2...12, art: nil, symbol: "pencil.and.list.clipboard"),
+        GameDefinition(id: "kategorikilat", names: ("Category Blitz", "Kategori Kilat"),
+                       blurbs: ("Name one fast or you're out", "Sebut satu, cepat, atau gugur"),
+                       accentColor: HuddleColors.kategoriKilat, playerRange: 2...12, art: nil, symbol: "bolt.fill"),
+        GameDefinition(id: "trivia", names: ("Trivia", "Trivia"),
+                       blurbs: ("Quiz night: buzz in, learn something", "Kuis seru: rebutan jawab, tambah wawasan"),
+                       accentColor: HuddleColors.trivia, playerRange: 2...12, art: nil, symbol: "lightbulb.fill"),
+        GameDefinition(id: "truthordare", names: ("Truth or Dare", "Jujur atau Tantangan"),
+                       blurbs: ("Tell the truth or take the dare", "Jawab jujur atau terima tantangan"),
+                       accentColor: HuddleColors.truthOrDare, playerRange: 2...12, art: nil, symbol: "flame.fill"),
     ]
 }
