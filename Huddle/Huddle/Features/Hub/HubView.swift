@@ -11,6 +11,7 @@ import SwiftUI
     let wordChain = WordChainGame()
     let spy = SpyGame()
     let twoLies = TwoLiesGame()
+    let abc = ABCGame()
 }
 
 struct HubView: View {
@@ -69,6 +70,7 @@ struct HubView: View {
                     case "emoji": EmojiCoordinator(game: games.emoji)
                     case "wordchain": WordChainCoordinator(game: games.wordChain)
                     case "spy": SpyCoordinator(game: games.spy)
+                    case "abc": ABCCoordinator(game: games.abc)
                     default: TwoLiesCoordinator(game: games.twoLies)
                     }
                 }

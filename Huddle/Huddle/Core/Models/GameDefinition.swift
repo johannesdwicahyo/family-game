@@ -44,5 +44,8 @@ struct GameDefinition: Identifiable, Sendable {
         GameDefinition(id: "roulette", names: ("Spin the Wheel", "Roda Putar"),
                        blurbs: ("A custom wheel for dares and decisions", "Roda pilihan untuk tantangan & keputusan"),
                        accentColor: HuddleColors.roulette, playerRange: 1...99, art: "Card-roulette", symbol: "circle.circle.fill"),
+        GameDefinition(id: "abc", names: ("Name Place Animal", "ABC Lima Dasar"),
+                       blurbs: ("Fingers pick a letter, pens race the clock", "Jari menentukan huruf, pulpen berpacu"),
+                       accentColor: HuddleColors.abc, playerRange: 2...12, art: nil, symbol: "pencil.and.list.clipboard"),
     ]
 }

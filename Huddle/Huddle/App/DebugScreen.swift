@@ -6,6 +6,7 @@ import SwiftUI
 /// spy, twolies, result, setup (Spy Location's setup screen). Add `-huddle_language id` (or `en`) to pick the language.
 enum DebugScreen: String {
     case hub, settings, impostor, wordbomb, whoami, mostlikelyto, roulette, emoji, wordchain, spy, twolies, result, setup
+    case abc
 
     static let current: DebugScreen? = {
         #if DEBUG
@@ -75,6 +76,10 @@ enum DebugScreen: String {
             g.twoLies.turn = 0
             g.twoLies.guesses = [1: 1, 2: 0, 3: 2]
             g.twoLies.phase = .guessIntro
+        case .abc:
+            g.abc.send(.start(names: names))
+            g.abc.send(.count(total: 11))
+            g.abc.send(.startWriting(at: Date().addingTimeInterval(600)))
         case .result:
             g.emoji.start(names: names)
             g.emoji.scores = [9, 14, 6, 11, 4]
