@@ -102,3 +102,49 @@ Random picks across all games (seed 20261024). Full files: `Huddle/Huddle/Resour
 |---|---|---|---|---|---|---|---|---|
 | Bahasa Indonesia | 451 | 371 (9) | 307 | 311 | 120 | 113 | 242 | 175 |
 | English | 441 | 354 (8) | 315 | 302 | 116 | 109 | 218 | 184 |
+
+## 1.1: Werewolf, Kata Terlarang, Tebak Gaya
+
+Files: `taboo_{id,en}.json`, `charades_{id,en}.json`. Werewolf has no content file: its narration lives in `Features/Werewolf/WerewolfViews.swift`.
+
+**Kata Terlarang** (word · ✗ forbidden words · theme)
+
+- Roro Jonggrang · ✗ Candi, Seribu, Bandung Bondowoso, Legenda, Putri · Indonesia
+- Stiker · ✗ Tempel, Chat, WhatsApp, Gambar, Lucu · Umum
+- Mager · ✗ Malas, Gerak, Rebahan, Kasur, Santai · Umum
+- Seblak · ✗ Kerupuk, Pedas, Bandung, Kencur, Basah · Makanan
+- Driver Ojol · ✗ Ojol, Motor, Jaket, Aplikasi, Order · Pekerjaan
+
+**Forbidden Words** (English)
+
+- Snooze button · ✗ Alarm, Morning, Sleep, Minutes, Wake · General
+- Jam karet · ✗ Late, Time, Rubber, Indonesian, Excuse · Indonesia
+- Lifeguard · ✗ Beach, Pool, Swim, Save, Whistle · Jobs
+- Among Us · ✗ Impostor, Crewmate, Spaceship, Vote, Sus · Entertainment
+
+**Tebak Gaya** (item · theme)
+
+- Ketiduran di Angkot · Kegiatan Sehari-hari
+- Rapat Online Lupa Mute · Kegiatan Sehari-hari
+- Pelangi di Matamu · Film & Lagu
+- Panjat Pinang · Indonesia
+- Gorila · Hewan
+
+**Charades** (English)
+
+- Stepping on a LEGO · Everyday Life
+- Searching for a signal · Everyday Life
+- Climbing the greased pole · Indonesia
+- Shot put · Sports
+- Orchestra Conductor · Jobs
+
+**Werewolf** (narration)
+
+- Pagi tanpa korban: “Malamnya sepi. Terlalu sepi. Ada yang sedang berbohong di sini.”
+- Serigala, setelah memilih: “Hapus senyum liciknya sebelum oper HP.”
+- “The rooster crows, and not everyone answers.”
+
+| Language | Kata Terlarang cards (themes) | Tebak Gaya items (themes) |
+|---|---|---|
+| Bahasa Indonesia | 556 (6) | 357 (6) |
+| English | 555 (6) | 363 (6) |

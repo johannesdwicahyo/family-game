@@ -44,5 +44,14 @@ struct GameDefinition: Identifiable, Sendable {
         GameDefinition(id: "roulette", names: ("Spin the Wheel", "Roda Putar"),
                        blurbs: ("A custom wheel for dares and decisions", "Roda pilihan untuk tantangan & keputusan"),
                        accentColor: HuddleColors.roulette, playerRange: 1...99, art: "Card-roulette", symbol: "circle.circle.fill"),
+        GameDefinition(id: "werewolf", names: ("Werewolf", "Werewolf"),
+                       blurbs: ("The village sleeps. The wolves don't", "Desa tertidur, serigala berburu"),
+                       accentColor: HuddleColors.werewolf, playerRange: 5...12, art: nil, symbol: "moon.stars.fill"),
+        GameDefinition(id: "taboo", names: ("Forbidden Words", "Kata Terlarang"),
+                       blurbs: ("Describe it without the banned words", "Jelaskan tanpa menyebut kata terlarang"),
+                       accentColor: HuddleColors.taboo, playerRange: 4...12, art: nil, symbol: "text.bubble.fill"),
+        GameDefinition(id: "charades", names: ("Charades", "Tebak Gaya"),
+                       blurbs: ("Act it out, not a word allowed", "Peragakan tanpa bersuara"),
+                       accentColor: HuddleColors.charades, playerRange: 4...12, art: nil, symbol: "figure.wave"),
     ]
 }

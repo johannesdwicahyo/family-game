@@ -11,6 +11,9 @@ import SwiftUI
     let wordChain = WordChainGame()
     let spy = SpyGame()
     let twoLies = TwoLiesGame()
+    let werewolf = WerewolfGame()
+    let taboo = TeamGame<TabooCard>(id: "taboo", buzzPenalty: 1)
+    let charades = TeamGame<CharadesCard>(id: "charades")
 }
 
 struct HubView: View {
@@ -69,6 +72,9 @@ struct HubView: View {
                     case "emoji": EmojiCoordinator(game: games.emoji)
                     case "wordchain": WordChainCoordinator(game: games.wordChain)
                     case "spy": SpyCoordinator(game: games.spy)
+                    case "werewolf": WerewolfCoordinator(game: games.werewolf)
+                    case "taboo": TabooCoordinator(game: games.taboo)
+                    case "charades": CharadesCoordinator(game: games.charades)
                     default: TwoLiesCoordinator(game: games.twoLies)
                     }
                 }

@@ -35,6 +35,9 @@ enum HuddleColors {
     static let wordChain = Color(hex: "#0E7F74")
     static let spy = Color(hex: "#5B4BDB")
     static let twoLies = Color(hex: "#C42A7A")
+    static let werewolf = Color(hex: "#33407A")
+    static let taboo = Color(hex: "#5B7A10")
+    static let charades = Color(hex: "#0A6C8C")
 
     // Meaning
     static let danger = Color(hex: "#C8302A")

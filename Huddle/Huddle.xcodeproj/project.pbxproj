@@ -12,6 +12,7 @@
 		0477D02CC61C969BEACF71B6 /* ImpostorVoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3EFF12CE41ED96B538E4A93 /* ImpostorVoteView.swift */; };
 		0551644BD8BD9DDD31D4471B /* WordBombCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E0D44900EFB6A9A25FA7516 /* WordBombCoordinator.swift */; };
 		0635EFBCEDD29FEBFBF4A4B2 /* reveal.wav in Resources */ = {isa = PBXBuildFile; fileRef = 5A683629FCB4880708EDE750 /* reveal.wav */; };
+		08AB1DCD53E4246AF07A7715 /* charades_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 8317D90B46C9F4DBD7C56FC7 /* charades_en.json */; };
 		092D66A26164A51249895123 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70CFB486F0376C3C5CAABAB1 /* AppState.swift */; };
 		0A7325659DC7AF8038E28D26 /* twolies_id.json in Resources */ = {isa = PBXBuildFile; fileRef = 867739A95984EC62C605CB92 /* twolies_id.json */; };
 		0B58B388751F53639B3B76C1 /* PlayThroughTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 233BB8669CECE3AA82A1A75D /* PlayThroughTests.swift */; };
@@ -28,6 +29,7 @@
 		27E8A92FE449504A9BF31F30 /* TimerRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5314861184126B5BC43C3B2 /* TimerRing.swift */; };
 		27EF8B5F73196C95E515DE04 /* start.wav in Resources */ = {isa = PBXBuildFile; fileRef = 8261AB55A6AD072244B0C870 /* start.wav */; };
 		2AABFE6F69572664BECB812C /* MostLikelyToSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34EFA029CE48FECE72A1A42 /* MostLikelyToSetupView.swift */; };
+		2AD8512D8FD8594655BF16CC /* CharadesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AC61A277B00320AEB47176 /* CharadesViews.swift */; };
 		2C021FFAADCF5BFF011D92D8 /* wrong.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2026B0A72B10688CBC51E41D /* wrong.wav */; };
 		2C64904889A2A26836DE68F9 /* SpyGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8829AF6E798B2DBE160639A /* SpyGame.swift */; };
 		2FD61F0C2E1B294AEA4863ED /* PassScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C71D0EEA640B882AD5CE2C0 /* PassScreen.swift */; };
@@ -35,17 +37,21 @@
 		3F198E19DA29964928D821A1 /* ImpostorSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933A19223F6587440912A2D8 /* ImpostorSetupView.swift */; };
 		3F82AA6690DAB2F75FD1E74E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A9825CE8FC8FD3612224701 /* SettingsView.swift */; };
 		43F803B089FC18B0E211AF73 /* GlowButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4DDF90CC922854E86F61D19 /* GlowButton.swift */; };
+		46005F49F84046E1F1E21395 /* TeamScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCE54A411028121BD62C09F6 /* TeamScreens.swift */; };
 		46C6E11E9D261CF71B541D1E /* spy_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 32F359730574C8980557D941 /* spy_en.json */; };
 		471714172F0F5E3A9D057FB6 /* whoami_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 62A31AA0CE83F31B59E48978 /* whoami_en.json */; };
 		49A24A289D5F281792954AD0 /* EmojiGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96DEC91744FA7743A4AEA5BB /* EmojiGame.swift */; };
+		4E4B622EB1DDECE4CF81F76F /* WerewolfViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9EA2BAF3E991A81D9FFEE87 /* WerewolfViews.swift */; };
 		4FFF07FCE7E6A3B3347067B4 /* WhoAmIPassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A94367943E8C9B61F1E551 /* WhoAmIPassView.swift */; };
 		509BBC85EA2416568CD2153C /* Ads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577F36F5FB3958C8ACB93747 /* Ads.swift */; };
 		510E2FD78FEC59B6DFEB7F62 /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B095527E000C3B5BDBD88D3 /* Feedback.swift */; };
 		518C71303DBD0908936690B8 /* MostLikelyToRevealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F730C4325D0E7D2D377D5726 /* MostLikelyToRevealView.swift */; };
+		52A159B360654FF5FCB25DF2 /* WerewolfTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8E7D6CD20F54433963A7097 /* WerewolfTests.swift */; };
 		56EAF62AD2E84986B9D66A01 /* WhoAmITurnResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B3E939BD0CB71C16DB6FC88 /* WhoAmITurnResultView.swift */; };
 		5D7B57C80ED8BBA8DA4F5EAF /* MostLikelyToQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5DE3FAFCFF28BD268BFE1D3 /* MostLikelyToQuestionView.swift */; };
 		5FC492ADC3681407AFBD83BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2052250F94359135F7B5FFF3 /* Assets.xcassets */; };
 		5FFE04C4CF37CDA5F7B2542B /* win.wav in Resources */ = {isa = PBXBuildFile; fileRef = DDF02EBCD9E56FFBFBE697C2 /* win.wav */; };
+		60DE320C9E0B4D01EA05DE7C /* taboo_id.json in Resources */ = {isa = PBXBuildFile; fileRef = 6F352DCFA6A343FA0A818BE6 /* taboo_id.json */; };
 		64155FA2B0B2E8B00500E5CB /* RouletteWheelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D00BD9B4CE99E023886D9BB /* RouletteWheelView.swift */; };
 		66BE36348884B2E45776E929 /* NeonCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FCEDA16394F1F3A0AB78884 /* NeonCard.swift */; };
 		6711F9938C18EF19C369A317 /* boom.wav in Resources */ = {isa = PBXBuildFile; fileRef = 18C87D94B9E781E29432F658 /* boom.wav */; };
@@ -62,7 +68,9 @@
 		879BE9181CADE54B0798DA32 /* HuddleTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = E46B546F7FCF36F8EE67136C /* HuddleTypography.swift */; };
 		8823549135B4A3424FBA9F16 /* GameResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 703A6856907591899552682B /* GameResult.swift */; };
 		8993E97075C31376EA96DFDD /* HuddleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41006EB5E0CF2CA7A2865B38 /* HuddleApp.swift */; };
+		8A1E364C23FCE03506464AAC /* WerewolfRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = A440E9DAF23ACCA032956400 /* WerewolfRules.swift */; };
 		8A71B95B6B2091B238B41C58 /* EmojiViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2EC9E7E7EC05E071A8F2FB3 /* EmojiViews.swift */; };
+		955C9B996F7825C72B93A920 /* charades_id.json in Resources */ = {isa = PBXBuildFile; fileRef = 490FB33D84AC2D83BF9321A8 /* charades_id.json */; };
 		987B354A8CDF20A7B1123B28 /* WordBombSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA069E102D10DE6F91E07DA /* WordBombSetupView.swift */; };
 		98A7FA371C02FA7CE196FBB0 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 53D91CA8A4E0039917A4D670 /* GoogleMobileAds */; };
 		9922C1DC28BD9F376D950B57 /* TwoLiesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80591F34D7EA7D346EDD80A6 /* TwoLiesViews.swift */; };
@@ -78,12 +86,15 @@
 		B01BEC56A0A2FD8EF8312CB0 /* spy_id.json in Resources */ = {isa = PBXBuildFile; fileRef = 9BA06B8C36516BFAA0FD39C5 /* spy_id.json */; };
 		B0FFC44153C49AC9AEEB1DE5 /* WhoAmIResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016745EEB53B8399B8A646AD /* WhoAmIResultView.swift */; };
 		B4867DE9737473E6A9E05571 /* RouletteGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554F195BF9CD931B71AD4FFA /* RouletteGame.swift */; };
+		B6D31B820074A9667DDAA921 /* taboo_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 1099F3F045AA38AF06B85232 /* taboo_en.json */; };
 		BA9AF84A87A730A87433784E /* BricolageGrotesque-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = D4924E445E01B90A55D4859B /* BricolageGrotesque-OFL.txt */; };
+		BB4CF341FB679E3F5AD38EAB /* WerewolfGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F45463C7650AD089BF22A2F /* WerewolfGame.swift */; };
 		BD27D77CC8F9B5992D7F1672 /* WordCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 074D0E4504A16EA3D8B6B81A /* WordCheck.swift */; };
 		BEBB15DA549798F5F2975F06 /* whoami_id.json in Resources */ = {isa = PBXBuildFile; fileRef = F71A14B9B34554EDAB01DDDF /* whoami_id.json */; };
 		C3FC280C8612BB9F7EBA5E4F /* WordBombResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBD3B3E1B3E9BF7EA7412346 /* WordBombResultView.swift */; };
 		C822E21DB353BA1AD0D40534 /* ImpostorElimRevealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F486A970AA466FF1F61302CB /* ImpostorElimRevealView.swift */; };
 		C84EC64003706FB77F7A8A6E /* SpyViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38A2F398A081A3AF96414438 /* SpyViews.swift */; };
+		CBF2831525E496B9B2AD5D27 /* TeamPlayTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF3C516055ED8DE771C8D9AF /* TeamPlayTests.swift */; };
 		CC0CE2D6DFD9325AE026B3EA /* WordBombPlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CA6146552B466A7E2159B51 /* WordBombPlayView.swift */; };
 		D01281624BC1618C58BA65AA /* ImpostorResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B259196AE82673BAA8880D6 /* ImpostorResultView.swift */; };
 		D03BAEDC3649F85A35F10845 /* WordChainViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9208816638FA9426DE2C743D /* WordChainViews.swift */; };
@@ -92,6 +103,7 @@
 		D4B565F4711AFEE077CFAF62 /* wordchain_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 76FA6231F80ABD19924974B0 /* wordchain_en.json */; };
 		DB07DBAA03485C26152B70C9 /* MostLikelyToGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DA544751B20A064219ACD5E /* MostLikelyToGame.swift */; };
 		DB25D4DF76D96A57142331F2 /* wordchain_id.json in Resources */ = {isa = PBXBuildFile; fileRef = E91E626B62F14CE70EB18C6B /* wordchain_id.json */; };
+		DCBE9DA59814FE87D834A9AA /* TeamPlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD3B86E1AB32D8CCF3E4C89F /* TeamPlay.swift */; };
 		DE7D39274E9E958238B88631 /* MostLikelyToCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C62838CB86DB176DCCC5D8E /* MostLikelyToCoordinator.swift */; };
 		DEA33014AA0D77464086615D /* Countdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A83C89635F0F56517ECEBC /* Countdown.swift */; };
 		E2AD0E565D6ECF9C25D3D11D /* WhoAmICoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE77A096FD954AB5D45912EF /* WhoAmICoordinator.swift */; };
@@ -101,6 +113,7 @@
 		E7B5F345AF1573D245D07648 /* GoogleUserMessagingPlatform in Frameworks */ = {isa = PBXBuildFile; productRef = 1BCC3F64E98F4D453C84E032 /* GoogleUserMessagingPlatform */; };
 		EE055505D77133CAE9613A67 /* WhoAmIPlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DA8E14CF455F8A103E55A35 /* WhoAmIPlayView.swift */; };
 		EE58F803910E05D236195717 /* HuddleColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74A66745AD122A84ED6569F0 /* HuddleColors.swift */; };
+		EEC96A296D373F8EC8C4A9B7 /* TabooViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FED0626EB9DB91A8426D820F /* TabooViews.swift */; };
 		F322DBCC92271DD8C868F000 /* TwoLiesGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = B750E4512AD9BD2F961E01C5 /* TwoLiesGame.swift */; };
 		F6541B6A373EB290C72B29B3 /* wordbomb_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 7E48C9760266642CA4574E31 /* wordbomb_en.json */; };
 		F9DE2B3EB690F333D2CC8ABB /* ImpostorData.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDD8C66D2BDFAC99722703F6 /* ImpostorData.swift */; };
@@ -135,6 +148,7 @@
 		0C17D379A6A18D3F4FB5E7DB /* GameLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogicTests.swift; sourceTree = "<group>"; };
 		0DA8E14CF455F8A103E55A35 /* WhoAmIPlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmIPlayView.swift; sourceTree = "<group>"; };
 		0E7C53545CB08F5301DE81A0 /* RouletteEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouletteEditView.swift; sourceTree = "<group>"; };
+		1099F3F045AA38AF06B85232 /* taboo_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = taboo_en.json; sourceTree = "<group>"; };
 		18C87D94B9E781E29432F658 /* boom.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = boom.wav; sourceTree = "<group>"; };
 		18E9209B55773F1CB775BC4F /* WordBombBoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBombBoomView.swift; sourceTree = "<group>"; };
 		1B3E939BD0CB71C16DB6FC88 /* WhoAmITurnResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmITurnResultView.swift; sourceTree = "<group>"; };
@@ -157,6 +171,7 @@
 		3E0D44900EFB6A9A25FA7516 /* WordBombCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBombCoordinator.swift; sourceTree = "<group>"; };
 		41006EB5E0CF2CA7A2865B38 /* HuddleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HuddleApp.swift; sourceTree = "<group>"; };
 		453D0189FA2BEE9FCA74CE05 /* WhoAmISetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmISetupView.swift; sourceTree = "<group>"; };
+		490FB33D84AC2D83BF9321A8 /* charades_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = charades_id.json; sourceTree = "<group>"; };
 		49A83C89635F0F56517ECEBC /* Countdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Countdown.swift; sourceTree = "<group>"; };
 		4DD0BA2263E3E1536BE50B21 /* WordChainGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordChainGame.swift; sourceTree = "<group>"; };
 		53A12A46C3D592472B541844 /* impostor_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = impostor_en.json; sourceTree = "<group>"; };
@@ -172,6 +187,7 @@
 		6A0AE561D3CDB8A4E112AE4A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		6A9825CE8FC8FD3612224701 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		6BB9A2D7EB595E75B13A9756 /* DebugScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugScreen.swift; sourceTree = "<group>"; };
+		6F352DCFA6A343FA0A818BE6 /* taboo_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = taboo_id.json; sourceTree = "<group>"; };
 		703A6856907591899552682B /* GameResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameResult.swift; sourceTree = "<group>"; };
 		707CE280CBD8E5609C585E9D /* WhoAmIGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmIGame.swift; sourceTree = "<group>"; };
 		70CFB486F0376C3C5CAABAB1 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
@@ -182,9 +198,11 @@
 		7809CC538C27030D73501527 /* mostlikelyto_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mostlikelyto_id.json; sourceTree = "<group>"; };
 		7813F47380AAFBA571BD21E2 /* HubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HubView.swift; sourceTree = "<group>"; };
 		7E48C9760266642CA4574E31 /* wordbomb_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = wordbomb_en.json; sourceTree = "<group>"; };
+		7F45463C7650AD089BF22A2F /* WerewolfGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WerewolfGame.swift; sourceTree = "<group>"; };
 		80591F34D7EA7D346EDD80A6 /* TwoLiesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TwoLiesViews.swift; sourceTree = "<group>"; };
 		80E3C04D668184CBCF66605A /* RouletteResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouletteResultView.swift; sourceTree = "<group>"; };
 		8261AB55A6AD072244B0C870 /* start.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = start.wav; sourceTree = "<group>"; };
+		8317D90B46C9F4DBD7C56FC7 /* charades_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = charades_en.json; sourceTree = "<group>"; };
 		834D8CC3F48E706124469687 /* RouletteCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouletteCoordinator.swift; sourceTree = "<group>"; };
 		83A94367943E8C9B61F1E551 /* WhoAmIPassView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmIPassView.swift; sourceTree = "<group>"; };
 		867739A95984EC62C605CB92 /* twolies_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = twolies_id.json; sourceTree = "<group>"; };
@@ -202,6 +220,7 @@
 		9BA06B8C36516BFAA0FD39C5 /* spy_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = spy_id.json; sourceTree = "<group>"; };
 		A330CFE468E16B96E400E2A5 /* ImpostorDiscussView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorDiscussView.swift; sourceTree = "<group>"; };
 		A3EFF12CE41ED96B538E4A93 /* ImpostorVoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorVoteView.swift; sourceTree = "<group>"; };
+		A440E9DAF23ACCA032956400 /* WerewolfRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WerewolfRules.swift; sourceTree = "<group>"; };
 		A69A7044852D76CBF45B8162 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
 		A949A1FE1F80D77AB793D96F /* MostLikelyToVoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostLikelyToVoteView.swift; sourceTree = "<group>"; };
 		B274200732F7BB7C7D5E3811 /* emoji_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = emoji_id.json; sourceTree = "<group>"; };
@@ -211,6 +230,7 @@
 		B5314861184126B5BC43C3B2 /* TimerRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerRing.swift; sourceTree = "<group>"; };
 		B57570D26DA5FBF1624A4959 /* WordBombData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBombData.swift; sourceTree = "<group>"; };
 		B69E28D2A9EE5E8EF099D986 /* impostor_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = impostor_id.json; sourceTree = "<group>"; };
+		B6AC61A277B00320AEB47176 /* CharadesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharadesViews.swift; sourceTree = "<group>"; };
 		B750E4512AD9BD2F961E01C5 /* TwoLiesGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TwoLiesGame.swift; sourceTree = "<group>"; };
 		B7C68BBCF852F5AC68A90C5B /* Recent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recent.swift; sourceTree = "<group>"; };
 		B946E4AB9E92DCD68CAC7461 /* HuddleTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HuddleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -221,20 +241,26 @@
 		C5DE3FAFCFF28BD268BFE1D3 /* MostLikelyToQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostLikelyToQuestionView.swift; sourceTree = "<group>"; };
 		C74D50C85F3C50F0B37E6ABD /* Huddle.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Huddle.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C8829AF6E798B2DBE160639A /* SpyGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpyGame.swift; sourceTree = "<group>"; };
+		CF3C516055ED8DE771C8D9AF /* TeamPlayTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamPlayTests.swift; sourceTree = "<group>"; };
 		D37DAC3B0760C2F92BC84360 /* ImpostorRevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorRevealView.swift; sourceTree = "<group>"; };
 		D4924E445E01B90A55D4859B /* BricolageGrotesque-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "BricolageGrotesque-OFL.txt"; sourceTree = "<group>"; };
 		D5B6F74F66950356BF6EC96D /* PlayerBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerBadge.swift; sourceTree = "<group>"; };
 		DD1FE4DB2EFD7E885EEA09D3 /* MostLikelyToData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostLikelyToData.swift; sourceTree = "<group>"; };
+		DD3B86E1AB32D8CCF3E4C89F /* TeamPlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamPlay.swift; sourceTree = "<group>"; };
 		DDF02EBCD9E56FFBFBE697C2 /* win.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = win.wav; sourceTree = "<group>"; };
 		DE77A096FD954AB5D45912EF /* WhoAmICoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmICoordinator.swift; sourceTree = "<group>"; };
 		E46B546F7FCF36F8EE67136C /* HuddleTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HuddleTypography.swift; sourceTree = "<group>"; };
 		E91E626B62F14CE70EB18C6B /* wordchain_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = wordchain_id.json; sourceTree = "<group>"; };
+		E9EA2BAF3E991A81D9FFEE87 /* WerewolfViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WerewolfViews.swift; sourceTree = "<group>"; };
 		ED175379602A6D5163992A70 /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = id.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		EDD8C66D2BDFAC99722703F6 /* ImpostorData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorData.swift; sourceTree = "<group>"; };
 		F486A970AA466FF1F61302CB /* ImpostorElimRevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorElimRevealView.swift; sourceTree = "<group>"; };
 		F71A14B9B34554EDAB01DDDF /* whoami_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = whoami_id.json; sourceTree = "<group>"; };
 		F730C4325D0E7D2D377D5726 /* MostLikelyToRevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostLikelyToRevealView.swift; sourceTree = "<group>"; };
+		F8E7D6CD20F54433963A7097 /* WerewolfTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WerewolfTests.swift; sourceTree = "<group>"; };
 		FBD3B3E1B3E9BF7EA7412346 /* WordBombResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBombResultView.swift; sourceTree = "<group>"; };
+		FCE54A411028121BD62C09F6 /* TeamScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamScreens.swift; sourceTree = "<group>"; };
+		FED0626EB9DB91A8426D820F /* TabooViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabooViews.swift; sourceTree = "<group>"; };
 		FF040C4E25A7C6D32CABB26B /* correct.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = correct.wav; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -315,6 +341,16 @@
 			path = Impostor;
 			sourceTree = "<group>";
 		};
+		3BBD627DEA17C81AD1BB9DA1 /* Werewolf */ = {
+			isa = PBXGroup;
+			children = (
+				7F45463C7650AD089BF22A2F /* WerewolfGame.swift */,
+				A440E9DAF23ACCA032956400 /* WerewolfRules.swift */,
+				E9EA2BAF3E991A81D9FFEE87 /* WerewolfViews.swift */,
+			);
+			path = Werewolf;
+			sourceTree = "<group>";
+		};
 		46812467299FC5154B982F16 /* WordChain */ = {
 			isa = PBXGroup;
 			children = (
@@ -327,6 +363,7 @@
 		503399F40534E28C6ED35BEE /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				E046F50B174DE4469BD792BD /* Charades */,
 				BBEEA68675739E3CD26B87C3 /* Emoji */,
 				AB7CD03FBDCC472B9B424306 /* Hub */,
 				3AC476D8AD3C2001961D3150 /* Impostor */,
@@ -335,7 +372,9 @@
 				E294E5FE878042C99E4BF341 /* Roulette */,
 				AA5CE31CE9F8E63DDA8DDC0C /* Settings */,
 				6807B7A190B0B9F90C5ADCAF /* Spy */,
+				E758BC16A0CA3D0CCA3D33AE /* Taboo */,
 				F6D608A0740582C173A859B1 /* TwoLies */,
+				3BBD627DEA17C81AD1BB9DA1 /* Werewolf */,
 				E76322AF77D606B724612F89 /* WhoAmI */,
 				8746038DC1D91ECD047BA1C9 /* WordBomb */,
 				46812467299FC5154B982F16 /* WordChain */,
@@ -349,6 +388,7 @@
 				37AAA83CEF2397FE0B65649E /* GameDefinition.swift */,
 				703A6856907591899552682B /* GameResult.swift */,
 				BB32DC836F593148CDB2E6A3 /* Player.swift */,
+				DD3B86E1AB32D8CCF3E4C89F /* TeamPlay.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -433,6 +473,7 @@
 				8FCEDA16394F1F3A0AB78884 /* NeonCard.swift */,
 				3C71D0EEA640B882AD5CE2C0 /* PassScreen.swift */,
 				D5B6F74F66950356BF6EC96D /* PlayerBadge.swift */,
+				FCE54A411028121BD62C09F6 /* TeamScreens.swift */,
 				B5314861184126B5BC43C3B2 /* TimerRing.swift */,
 			);
 			path = Components;
@@ -442,6 +483,8 @@
 			isa = PBXGroup;
 			children = (
 				0C17D379A6A18D3F4FB5E7DB /* GameLogicTests.swift */,
+				CF3C516055ED8DE771C8D9AF /* TeamPlayTests.swift */,
+				F8E7D6CD20F54433963A7097 /* WerewolfTests.swift */,
 			);
 			path = HuddleTests;
 			sourceTree = "<group>";
@@ -530,6 +573,8 @@
 		BB897337E058940E87E0E48A /* WordData */ = {
 			isa = PBXGroup;
 			children = (
+				8317D90B46C9F4DBD7C56FC7 /* charades_en.json */,
+				490FB33D84AC2D83BF9321A8 /* charades_id.json */,
 				9075121BD876ED8716E93799 /* emoji_en.json */,
 				B274200732F7BB7C7D5E3811 /* emoji_id.json */,
 				53A12A46C3D592472B541844 /* impostor_en.json */,
@@ -538,6 +583,8 @@
 				7809CC538C27030D73501527 /* mostlikelyto_id.json */,
 				32F359730574C8980557D941 /* spy_en.json */,
 				9BA06B8C36516BFAA0FD39C5 /* spy_id.json */,
+				1099F3F045AA38AF06B85232 /* taboo_en.json */,
+				6F352DCFA6A343FA0A818BE6 /* taboo_id.json */,
 				2AE7A0EE64024549D7B0D8E1 /* twolies_en.json */,
 				867739A95984EC62C605CB92 /* twolies_id.json */,
 				62A31AA0CE83F31B59E48978 /* whoami_en.json */,
@@ -596,6 +643,14 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
+		E046F50B174DE4469BD792BD /* Charades */ = {
+			isa = PBXGroup;
+			children = (
+				B6AC61A277B00320AEB47176 /* CharadesViews.swift */,
+			);
+			path = Charades;
+			sourceTree = "<group>";
+		};
 		E294E5FE878042C99E4BF341 /* Roulette */ = {
 			isa = PBXGroup;
 			children = (
@@ -604,6 +659,14 @@
 				7CD65EC3DB4191544D26A7F7 /* Views */,
 			);
 			path = Roulette;
+			sourceTree = "<group>";
+		};
+		E758BC16A0CA3D0CCA3D33AE /* Taboo */ = {
+			isa = PBXGroup;
+			children = (
+				FED0626EB9DB91A8426D820F /* TabooViews.swift */,
+			);
+			path = Taboo;
 			sourceTree = "<group>";
 		};
 		E76322AF77D606B724612F89 /* WhoAmI */ = {
@@ -747,6 +810,8 @@
 				A23811B342C70E12BD205650 /* InfoPlist.strings in Resources */,
 				2399B3B2437E40030B41927A /* PrivacyInfo.xcprivacy in Resources */,
 				6711F9938C18EF19C369A317 /* boom.wav in Resources */,
+				08AB1DCD53E4246AF07A7715 /* charades_en.json in Resources */,
+				955C9B996F7825C72B93A920 /* charades_id.json in Resources */,
 				E3914C15D5A5ADF5595DBCCA /* correct.wav in Resources */,
 				F9E1A563D29AB2D76D650775 /* emoji_en.json in Resources */,
 				15C0E5B6673ACDA0EE1DF078 /* emoji_id.json in Resources */,
@@ -758,6 +823,8 @@
 				46C6E11E9D261CF71B541D1E /* spy_en.json in Resources */,
 				B01BEC56A0A2FD8EF8312CB0 /* spy_id.json in Resources */,
 				27EF8B5F73196C95E515DE04 /* start.wav in Resources */,
+				B6D31B820074A9667DDAA921 /* taboo_en.json in Resources */,
+				60DE320C9E0B4D01EA05DE7C /* taboo_id.json in Resources */,
 				ADFF0E2BA362E27B8ECF53C6 /* tick.wav in Resources */,
 				FA2810EB491441F7929A61C0 /* twolies_en.json in Resources */,
 				0A7325659DC7AF8038E28D26 /* twolies_id.json in Resources */,
@@ -788,6 +855,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				1AFACD4C276AE9622D41487D /* GameLogicTests.swift in Sources */,
+				CBF2831525E496B9B2AD5D27 /* TeamPlayTests.swift in Sources */,
+				52A159B360654FF5FCB25DF2 /* WerewolfTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -797,6 +866,7 @@
 			files = (
 				509BBC85EA2416568CD2153C /* Ads.swift in Sources */,
 				092D66A26164A51249895123 /* AppState.swift in Sources */,
+				2AD8512D8FD8594655BF16CC /* CharadesViews.swift in Sources */,
 				FCA0437CC31B00B095601213 /* ConfettiView.swift in Sources */,
 				9988C971321A6BA727134F94 /* ContentView.swift in Sources */,
 				DEA33014AA0D77464086615D /* Countdown.swift in Sources */,
@@ -845,9 +915,15 @@
 				2C64904889A2A26836DE68F9 /* SpyGame.swift in Sources */,
 				C84EC64003706FB77F7A8A6E /* SpyViews.swift in Sources */,
 				03DDEA32D41DBC2B8CDB8C6C /* Store.swift in Sources */,
+				EEC96A296D373F8EC8C4A9B7 /* TabooViews.swift in Sources */,
+				DCBE9DA59814FE87D834A9AA /* TeamPlay.swift in Sources */,
+				46005F49F84046E1F1E21395 /* TeamScreens.swift in Sources */,
 				27E8A92FE449504A9BF31F30 /* TimerRing.swift in Sources */,
 				F322DBCC92271DD8C868F000 /* TwoLiesGame.swift in Sources */,
 				9922C1DC28BD9F376D950B57 /* TwoLiesViews.swift in Sources */,
+				BB4CF341FB679E3F5AD38EAB /* WerewolfGame.swift in Sources */,
+				8A1E364C23FCE03506464AAC /* WerewolfRules.swift in Sources */,
+				4E4B622EB1DDECE4CF81F76F /* WerewolfViews.swift in Sources */,
 				E2AD0E565D6ECF9C25D3D11D /* WhoAmICoordinator.swift in Sources */,
 				0BB32DB11DDEFDAD719D882E /* WhoAmIData.swift in Sources */,
 				A6D1B09938FA23240F3DC3EB /* WhoAmIGame.swift in Sources */,

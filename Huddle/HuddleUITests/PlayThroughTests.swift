@@ -269,6 +269,83 @@ class PlayThroughTests: XCTestCase {
         shot("roulette_2_result")
     }
 
+    func testWerewolf() {
+        let names = ["Mia", "Leo", "Sam", "Ava", "Noah"]
+        launch(players: names)
+        open("Werewolf")
+        shot("werewolf_1_setup")
+        start()
+        // Tap through whatever comes up (roles are random) until the game ends.
+        var seen: Set<String> = []
+        for _ in 0..<150 {
+            usleep(600_000)
+            if app.buttons[t("PLAY AGAIN", "MAIN LAGI")].exists { break }
+            for b in [t("I'M READY", "AKU SIAP"), t("SHOW MY ROLE", "LIHAT PERANKU"), t("HIDE & PASS ON", "TUTUP & OPER"),
+                      t("CONTINUE", "LANJUT"), t("VOTE NOW", "VOTING SEKARANG")] where app.buttons[b].exists {
+                if !seen.contains(b) && b != t("I'M READY", "AKU SIAP") {
+                    seen.insert(b)
+                    shot("werewolf_2_\(seen.count)")
+                }
+                tap(b)
+                break
+            }
+            if let n = names.first(where: { app.buttons[$0].exists }) {
+                app.buttons[n].tap()
+                if app.buttons[t("CONFIRM", "YAKIN")].waitForExistence(timeout: 1) { tap(t("CONFIRM", "YAKIN")) }
+            }
+        }
+        XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
+        shot("werewolf_3_result")
+    }
+
+    func playTeamTurns(correctFirst: Int) {
+        tap(t("START TURN", "MULAI GILIRAN"))
+        for _ in 0..<correctFirst { tap(t("CORRECT", "BENAR")) }
+        XCTAssertTrue(app.staticTexts[t("TIME'S UP!", "WAKTU HABIS!")].waitForExistence(timeout: 40))
+    }
+
+    func testTaboo() {
+        launch(players: ["Mia", "Leo", "Sam", "Ava"])
+        open(t("Forbidden Words", "Kata Terlarang"))
+        tap(t("30 sec", "30 dtk"))
+        tap(t("10 pts", "10 poin"))
+        shot("taboo_1_setup")
+        start()
+        shot("taboo_2_ready")
+        tap(t("START TURN", "MULAI GILIRAN"))
+        shot("taboo_3_play")
+        for _ in 0..<11 { tap(t("CORRECT", "BENAR")) }
+        tap(t("FORBIDDEN", "TERLARANG"))
+        tap(t("SKIP", "LEWATI"))
+        XCTAssertTrue(app.staticTexts[t("TIME'S UP!", "WAKTU HABIS!")].waitForExistence(timeout: 40))
+        shot("taboo_4_summary")
+        tap(t("NEXT TEAM", "TIM BERIKUTNYA"))
+        playTeamTurns(correctFirst: 2)
+        tap(t("SEE RESULTS", "LIHAT HASIL"))
+        XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
+        shot("taboo_5_result")
+    }
+
+    func testCharades() {
+        launch(players: ["Mia", "Leo", "Sam", "Ava"])
+        open(t("Charades", "Tebak Gaya"))
+        tap(t("30 sec", "30 dtk"))
+        tap(t("10 pts", "10 poin"))
+        shot("charades_1_setup")
+        start()
+        tap(t("START TURN", "MULAI GILIRAN"))
+        shot("charades_2_play")
+        for _ in 0..<11 { tap(t("CORRECT", "BENAR")) }
+        tap(t("SKIP", "LEWATI"))
+        XCTAssertTrue(app.staticTexts[t("TIME'S UP!", "WAKTU HABIS!")].waitForExistence(timeout: 40))
+        shot("charades_3_summary")
+        tap(t("NEXT TEAM", "TIM BERIKUTNYA"))
+        playTeamTurns(correctFirst: 3)
+        tap(t("SEE RESULTS", "LIHAT HASIL"))
+        XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
+        shot("charades_4_result")
+    }
+
     func testSettings() {
         launch(players: ["Mia"])
         app.buttons[t("Settings", "Pengaturan")].tap()
