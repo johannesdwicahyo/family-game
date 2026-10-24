@@ -35,4 +35,27 @@ extension PlayThroughTests {
         XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
         shotB("abc_6_result")
     }
+
+    func testKategoriKilat() {
+        launch(players: ["Mia", "Leo", "Sam"])
+        open(t("Category Blitz", "Kategori Kilat"))
+        shotB("kilat_1_setup")
+        tap(t("12 sec", "12 dtk"))
+        tap("3")
+        start()
+        for r in 0..<3 {
+            if r == 0 { shotB("kilat_2_ready") }
+            tap(t("GO!", "MULAI!"))
+            for _ in 0..<3 { tap(t("GOT ONE", "BISA")) }
+            if r == 0 { shotB("kilat_3_play") }
+            tap(t("OUT", "GUGUR"))
+            if r == 0 { shotB("kilat_4_out") }
+            app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", t("NEXT:", "LANJUT:"))).firstMatch.tap()
+            tap(t("OUT", "GUGUR"))
+            if r == 0 { shotB("kilat_5_round") }
+            tap(r == 2 ? t("SEE RESULTS", "LIHAT HASIL") : t("NEXT ROUND", "RONDE BERIKUTNYA"))
+        }
+        XCTAssertTrue(app.buttons[t("PLAY AGAIN", "MAIN LAGI")].waitForExistence(timeout: 5))
+        shotB("kilat_6_result")
+    }
 }

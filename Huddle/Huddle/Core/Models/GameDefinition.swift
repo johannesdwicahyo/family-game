@@ -47,5 +47,8 @@ struct GameDefinition: Identifiable, Sendable {
         GameDefinition(id: "abc", names: ("Name Place Animal", "ABC Lima Dasar"),
                        blurbs: ("Fingers pick a letter, pens race the clock", "Jari menentukan huruf, pulpen berpacu"),
                        accentColor: HuddleColors.abc, playerRange: 2...12, art: nil, symbol: "pencil.and.list.clipboard"),
+        GameDefinition(id: "kategorikilat", names: ("Category Blitz", "Kategori Kilat"),
+                       blurbs: ("Name one fast or you're out", "Sebut satu, cepat, atau gugur"),
+                       accentColor: HuddleColors.kategoriKilat, playerRange: 2...12, art: nil, symbol: "bolt.fill"),
     ]
 }

@@ -20,6 +20,7 @@
 		15AE4CA01EE2D586DCB6EE10 /* GameDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37AAA83CEF2397FE0B65649E /* GameDefinition.swift */; };
 		15C0E5B6673ACDA0EE1DF078 /* emoji_id.json in Resources */ = {isa = PBXBuildFile; fileRef = B274200732F7BB7C7D5E3811 /* emoji_id.json */; };
 		15D9FD3C02965F73370D49A1 /* MostLikelyToResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62FDAB0E12EC463C4C14AA4B /* MostLikelyToResultView.swift */; };
+		17720F31D6F780B9D6937099 /* KategoriKilatModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BA1EA7003D25784C36C3DFB /* KategoriKilatModel.swift */; };
 		1824CE315DA99DDC0F14C96E /* RouletteCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 834D8CC3F48E706124469687 /* RouletteCoordinator.swift */; };
 		1AFACD4C276AE9622D41487D /* GameLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C17D379A6A18D3F4FB5E7DB /* GameLogicTests.swift */; };
 		1E2236996139376E3A40BF11 /* MostLikelyToVoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A949A1FE1F80D77AB793D96F /* MostLikelyToVoteView.swift */; };
@@ -34,6 +35,7 @@
 		395623D5E8EE4D07588E1E96 /* WhoAmISetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 453D0189FA2BEE9FCA74CE05 /* WhoAmISetupView.swift */; };
 		3F198E19DA29964928D821A1 /* ImpostorSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933A19223F6587440912A2D8 /* ImpostorSetupView.swift */; };
 		3F82AA6690DAB2F75FD1E74E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A9825CE8FC8FD3612224701 /* SettingsView.swift */; };
+		4084EB8EA2ACB48CAB69BE44 /* kategorikilat_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 3EBB0874DFE062251339AB7E /* kategorikilat_en.json */; };
 		43F803B089FC18B0E211AF73 /* GlowButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4DDF90CC922854E86F61D19 /* GlowButton.swift */; };
 		46C6E11E9D261CF71B541D1E /* spy_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 32F359730574C8980557D941 /* spy_en.json */; };
 		471714172F0F5E3A9D057FB6 /* whoami_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 62A31AA0CE83F31B59E48978 /* whoami_en.json */; };
@@ -56,6 +58,7 @@
 		77FA640743B39398B2E43DDB /* PlayThroughGamesB.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F8A26EF252A10BEFCEEB91 /* PlayThroughGamesB.swift */; };
 		7945D241FD1A1107D21E3B22 /* L.swift in Sources */ = {isa = PBXBuildFile; fileRef = C569AAF03F7A05EAAB738A12 /* L.swift */; };
 		799B634C180D9AD0CFD5C323 /* WordBombBoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E9209B55773F1CB775BC4F /* WordBombBoomView.swift */; };
+		7D5F24D9A90C047BE0FDDE84 /* KategoriKilatGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917444975A7115CED799FE91 /* KategoriKilatGame.swift */; };
 		7DD005199892F8E68650BB81 /* WordChainGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DD0BA2263E3E1536BE50B21 /* WordChainGame.swift */; };
 		7F215C5CE52ABEB4051C92E4 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB32DC836F593148CDB2E6A3 /* Player.swift */; };
 		7FA8AF2E5606FEBEF039EF87 /* RouletteEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E7C53545CB08F5301DE81A0 /* RouletteEditView.swift */; };
@@ -64,12 +67,14 @@
 		8823549135B4A3424FBA9F16 /* GameResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 703A6856907591899552682B /* GameResult.swift */; };
 		8993E97075C31376EA96DFDD /* HuddleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41006EB5E0CF2CA7A2865B38 /* HuddleApp.swift */; };
 		8A71B95B6B2091B238B41C58 /* EmojiViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2EC9E7E7EC05E071A8F2FB3 /* EmojiViews.swift */; };
+		8CFD2E2BD9589F69FE3415E5 /* KategoriKilatTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01DD85CC40B2464CEB4978B7 /* KategoriKilatTests.swift */; };
 		8EF7F0E15FFD783474EBF4FE /* ABCTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 751B1A0193EAB9EC83DA261B /* ABCTests.swift */; };
 		987B354A8CDF20A7B1123B28 /* WordBombSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA069E102D10DE6F91E07DA /* WordBombSetupView.swift */; };
 		98A7FA371C02FA7CE196FBB0 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 53D91CA8A4E0039917A4D670 /* GoogleMobileAds */; };
 		9922C1DC28BD9F376D950B57 /* TwoLiesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80591F34D7EA7D346EDD80A6 /* TwoLiesViews.swift */; };
 		9988C971321A6BA727134F94 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3584AA35AB0D5894ABE121 /* ContentView.swift */; };
 		9A5D900B82628930FD8AA576 /* HubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7813F47380AAFBA571BD21E2 /* HubView.swift */; };
+		9E7870291B7873FBD589C079 /* KategoriKilatViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 638A26D43B64AB0EFC590E13 /* KategoriKilatViews.swift */; };
 		A0ECBA5412115F08BEF5E1F1 /* wordbomb_id.json in Resources */ = {isa = PBXBuildFile; fileRef = 5C30C94D68E88472266820A9 /* wordbomb_id.json */; };
 		A23811B342C70E12BD205650 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = FFAF597F7782B585F745B28C /* InfoPlist.strings */; };
 		A2D333BB1D4DF994E154B67C /* RouletteResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E3C04D668184CBCF66605A /* RouletteResultView.swift */; };
@@ -106,6 +111,7 @@
 		E804EB63A16B18A3B4C409F8 /* ABCViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F8E18C566C9003ED2E1A937 /* ABCViews.swift */; };
 		EE055505D77133CAE9613A67 /* WhoAmIPlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DA8E14CF455F8A103E55A35 /* WhoAmIPlayView.swift */; };
 		EE58F803910E05D236195717 /* HuddleColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74A66745AD122A84ED6569F0 /* HuddleColors.swift */; };
+		EF5DD3EFBFF606346FC6DB97 /* kategorikilat_id.json in Resources */ = {isa = PBXBuildFile; fileRef = 4578195FE78C43E54CA65ED8 /* kategorikilat_id.json */; };
 		F322DBCC92271DD8C868F000 /* TwoLiesGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = B750E4512AD9BD2F961E01C5 /* TwoLiesGame.swift */; };
 		F6541B6A373EB290C72B29B3 /* wordbomb_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 7E48C9760266642CA4574E31 /* wordbomb_en.json */; };
 		F9DE2B3EB690F333D2CC8ABB /* ImpostorData.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDD8C66D2BDFAC99722703F6 /* ImpostorData.swift */; };
@@ -136,6 +142,7 @@
 
 /* Begin PBXFileReference section */
 		016745EEB53B8399B8A646AD /* WhoAmIResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmIResultView.swift; sourceTree = "<group>"; };
+		01DD85CC40B2464CEB4978B7 /* KategoriKilatTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KategoriKilatTests.swift; sourceTree = "<group>"; };
 		074D0E4504A16EA3D8B6B81A /* WordCheck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordCheck.swift; sourceTree = "<group>"; };
 		0C17D379A6A18D3F4FB5E7DB /* GameLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogicTests.swift; sourceTree = "<group>"; };
 		0DA8E14CF455F8A103E55A35 /* WhoAmIPlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmIPlayView.swift; sourceTree = "<group>"; };
@@ -161,9 +168,12 @@
 		3B259196AE82673BAA8880D6 /* ImpostorResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorResultView.swift; sourceTree = "<group>"; };
 		3C71D0EEA640B882AD5CE2C0 /* PassScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassScreen.swift; sourceTree = "<group>"; };
 		3E0D44900EFB6A9A25FA7516 /* WordBombCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBombCoordinator.swift; sourceTree = "<group>"; };
+		3EBB0874DFE062251339AB7E /* kategorikilat_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = kategorikilat_en.json; sourceTree = "<group>"; };
 		41006EB5E0CF2CA7A2865B38 /* HuddleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HuddleApp.swift; sourceTree = "<group>"; };
 		453D0189FA2BEE9FCA74CE05 /* WhoAmISetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhoAmISetupView.swift; sourceTree = "<group>"; };
+		4578195FE78C43E54CA65ED8 /* kategorikilat_id.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = kategorikilat_id.json; sourceTree = "<group>"; };
 		49A83C89635F0F56517ECEBC /* Countdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Countdown.swift; sourceTree = "<group>"; };
+		4BA1EA7003D25784C36C3DFB /* KategoriKilatModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KategoriKilatModel.swift; sourceTree = "<group>"; };
 		4DD0BA2263E3E1536BE50B21 /* WordChainGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordChainGame.swift; sourceTree = "<group>"; };
 		4F8E18C566C9003ED2E1A937 /* ABCViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ABCViews.swift; sourceTree = "<group>"; };
 		53A12A46C3D592472B541844 /* impostor_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = impostor_en.json; sourceTree = "<group>"; };
@@ -176,6 +186,7 @@
 		5D00BD9B4CE99E023886D9BB /* RouletteWheelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouletteWheelView.swift; sourceTree = "<group>"; };
 		62A31AA0CE83F31B59E48978 /* whoami_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = whoami_en.json; sourceTree = "<group>"; };
 		62FDAB0E12EC463C4C14AA4B /* MostLikelyToResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostLikelyToResultView.swift; sourceTree = "<group>"; };
+		638A26D43B64AB0EFC590E13 /* KategoriKilatViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KategoriKilatViews.swift; sourceTree = "<group>"; };
 		6A0AE561D3CDB8A4E112AE4A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		6A9825CE8FC8FD3612224701 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		6BB9A2D7EB595E75B13A9756 /* DebugScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugScreen.swift; sourceTree = "<group>"; };
@@ -201,6 +212,7 @@
 		8EDCE1F6A6F3ED4C9747835E /* ImpostorGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorGame.swift; sourceTree = "<group>"; };
 		8FCEDA16394F1F3A0AB78884 /* NeonCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeonCard.swift; sourceTree = "<group>"; };
 		9075121BD876ED8716E93799 /* emoji_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = emoji_en.json; sourceTree = "<group>"; };
+		917444975A7115CED799FE91 /* KategoriKilatGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KategoriKilatGame.swift; sourceTree = "<group>"; };
 		9208816638FA9426DE2C743D /* WordChainViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordChainViews.swift; sourceTree = "<group>"; };
 		92D92429F4E5DB666B9DC37B /* mostlikelyto_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mostlikelyto_en.json; sourceTree = "<group>"; };
 		933A19223F6587440912A2D8 /* ImpostorSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpostorSetupView.swift; sourceTree = "<group>"; };
@@ -351,6 +363,7 @@
 				BBEEA68675739E3CD26B87C3 /* Emoji */,
 				AB7CD03FBDCC472B9B424306 /* Hub */,
 				3AC476D8AD3C2001961D3150 /* Impostor */,
+				6F02E683D039378AC541CEFB /* KategoriKilat */,
 				7CA0D7822949FF3930785A24 /* MostLikelyTo */,
 				37CC26ED76478AB6BF5EF2C9 /* PlayerSetup */,
 				E294E5FE878042C99E4BF341 /* Roulette */,
@@ -391,6 +404,16 @@
 				38A2F398A081A3AF96414438 /* SpyViews.swift */,
 			);
 			path = Spy;
+			sourceTree = "<group>";
+		};
+		6F02E683D039378AC541CEFB /* KategoriKilat */ = {
+			isa = PBXGroup;
+			children = (
+				917444975A7115CED799FE91 /* KategoriKilatGame.swift */,
+				4BA1EA7003D25784C36C3DFB /* KategoriKilatModel.swift */,
+				638A26D43B64AB0EFC590E13 /* KategoriKilatViews.swift */,
+			);
+			path = KategoriKilat;
 			sourceTree = "<group>";
 		};
 		77D37FB621F41BDC6C37ED85 /* HuddleUITests */ = {
@@ -465,6 +488,7 @@
 			children = (
 				751B1A0193EAB9EC83DA261B /* ABCTests.swift */,
 				0C17D379A6A18D3F4FB5E7DB /* GameLogicTests.swift */,
+				01DD85CC40B2464CEB4978B7 /* KategoriKilatTests.swift */,
 			);
 			path = HuddleTests;
 			sourceTree = "<group>";
@@ -557,6 +581,8 @@
 				B274200732F7BB7C7D5E3811 /* emoji_id.json */,
 				53A12A46C3D592472B541844 /* impostor_en.json */,
 				B69E28D2A9EE5E8EF099D986 /* impostor_id.json */,
+				3EBB0874DFE062251339AB7E /* kategorikilat_en.json */,
+				4578195FE78C43E54CA65ED8 /* kategorikilat_id.json */,
 				92D92429F4E5DB666B9DC37B /* mostlikelyto_en.json */,
 				7809CC538C27030D73501527 /* mostlikelyto_id.json */,
 				32F359730574C8980557D941 /* spy_en.json */,
@@ -775,6 +801,8 @@
 				15C0E5B6673ACDA0EE1DF078 /* emoji_id.json in Resources */,
 				A35FFB61E0584A19788E7E37 /* impostor_en.json in Resources */,
 				D0EC5C1BD56377FCEF1CDDBA /* impostor_id.json in Resources */,
+				4084EB8EA2ACB48CAB69BE44 /* kategorikilat_en.json in Resources */,
+				EF5DD3EFBFF606346FC6DB97 /* kategorikilat_id.json in Resources */,
 				FE09C61BF075927104C6A246 /* mostlikelyto_en.json in Resources */,
 				7FE3DC761B8A13D4E41C8898 /* mostlikelyto_id.json in Resources */,
 				0635EFBCEDD29FEBFBF4A4B2 /* reveal.wav in Resources */,
@@ -813,6 +841,7 @@
 			files = (
 				8EF7F0E15FFD783474EBF4FE /* ABCTests.swift in Sources */,
 				1AFACD4C276AE9622D41487D /* GameLogicTests.swift in Sources */,
+				8CFD2E2BD9589F69FE3415E5 /* KategoriKilatTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -849,6 +878,9 @@
 				25B60ABF587E71425CAD29C0 /* ImpostorRevealView.swift in Sources */,
 				3F198E19DA29964928D821A1 /* ImpostorSetupView.swift in Sources */,
 				0477D02CC61C969BEACF71B6 /* ImpostorVoteView.swift in Sources */,
+				7D5F24D9A90C047BE0FDDE84 /* KategoriKilatGame.swift in Sources */,
+				17720F31D6F780B9D6937099 /* KategoriKilatModel.swift in Sources */,
+				9E7870291B7873FBD589C079 /* KategoriKilatViews.swift in Sources */,
 				7945D241FD1A1107D21E3B22 /* L.swift in Sources */,
 				DE7D39274E9E958238B88631 /* MostLikelyToCoordinator.swift in Sources */,
 				E3AC91B6338B5E6DE90D3F1A /* MostLikelyToData.swift in Sources */,
