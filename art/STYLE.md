@@ -45,3 +45,8 @@ Cards: Word Bomb (anchor), Impostor, Most Likely To, Spy (re-done in violet; the
 `v3-first/`), Who Am I, Emoji Riddles, Two Lies, Word Chain, Spin the Wheel. Plus `trophy` (result
 screens) and the app icon (three speech bubbles on tomato, `cut/icon-draft-1024.png`, installed as AppIcon).
 In-app type: Bricolage Grotesque ExtraBold (SIL OFL) for display, SF Pro for text.
+
+## Set (Huddle 1.1)
+Cards: Werewolf (scratched moon), Forbidden Words (zipped speech bubble), Charades (mime gloves), ABC Lima Dasar
+(pencil on grid pad), Category Blitz (lightning stopwatch), Trivia (light bulb), Truth or Dare (heart and flame cards).
+Taboo and Charades use the v3 palette in their art; their UI accents are slate #4A5568 and coffee #7A4E2D.
