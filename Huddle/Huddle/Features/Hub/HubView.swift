@@ -25,9 +25,14 @@ struct HubView: View {
     @State private var games = Games()
     @State private var path: [String] = []
     @State private var appeared = false
+    /// Comma-separated ids of the new games already opened, so their NEW tag goes away.
+    @AppStorage("huddle_played_new") private var playedNew = ""
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.horizontalSizeClass) private var sizeClass
     private var wide: Bool { sizeClass == .regular }
+    private func isNew(_ id: String) -> Bool {
+        GameDefinition.newGames.contains(id) && !playedNew.split(separator: ",").contains(Substring(id))
+    }
     private var columns: [GridItem] {
         [GridItem(.adaptive(minimum: wide ? 210 : 150, maximum: wide ? 280 : 220), spacing: wide ? 18 : 12)]
     }
@@ -37,18 +42,29 @@ struct HubView: View {
             ScrollView {
                 VStack(spacing: 16) {
                     header
-                    LazyVGrid(columns: columns, spacing: 12) {
-                        ForEach(Array(GameDefinition.allGames.enumerated()), id: \.element.id) { index, game in
-                            NavigationLink(value: game.id) {
-                                GameCard(game: game)
+                    ForEach(HubSection.all, id: \.games) { section in
+                        VStack(alignment: .leading, spacing: 10) {
+                            Text(section.title)
+                                .font(HuddleFont.display(20))
+                                .foregroundColor(HuddleColors.textPrimary)
+                                .accessibilityAddTraits(.isHeader)
+                                .padding(.leading, 4)
+                            LazyVGrid(columns: columns, spacing: 12) {
+                                ForEach(section.games, id: \.self) { id in
+                                    let index = HubSection.order.firstIndex(of: id) ?? 0
+                                    NavigationLink(value: id) {
+                                        GameCard(game: GameDefinition.find(id), isNew: isNew(id))
+                                    }
+                                    .buttonStyle(GlowButtonStyle())
+                                    .opacity(appeared ? 1 : 0)
+                                    .offset(y: appeared || reduceMotion ? 0 : 20)
+                                    .animation(reduceMotion ? .easeOut(duration: 0.2) : .spring(duration: 0.5).delay(Double(index) * 0.04), value: appeared)
+                                }
                             }
-                            .buttonStyle(GlowButtonStyle())
-                            .opacity(appeared ? 1 : 0)
-                            .offset(y: appeared || reduceMotion ? 0 : 20)
-                            .animation(reduceMotion ? .easeOut(duration: 0.2) : .spring(duration: 0.5).delay(Double(index) * 0.04), value: appeared)
                         }
+                        .padding(.horizontal, 16)
+                        .padding(.top, 6)
                     }
-                    .padding(.horizontal, 16)
                 }
                 .padding(.bottom, 24)
                 .readableColumn(wide ? 960 : Layout.maxWidth)
@@ -88,6 +104,10 @@ struct HubView: View {
                 }
                 .readableColumn()
                 .background(HuddleColors.background.ignoresSafeArea())
+                .onAppear {
+                    // ponytail: opening a new game counts as playing it once.
+                    if isNew(gameId) { playedNew += (playedNew.isEmpty ? "" : ",") + gameId }
+                }
             }
             .sheet(isPresented: $showSettings) {
                 SettingsView()
@@ -147,8 +167,24 @@ struct HubBackground: View {
     }
 }
 
+/// The hub's groups, in display order.
+struct HubSection {
+    let names: (en: String, id: String)
+    let games: [String]
+    var title: String { L(names.en, names.id) }
+
+    static let all: [HubSection] = [
+        HubSection(names: ("Guessing", "Tebak-tebakan"), games: ["whoami", "emoji", "charades", "trivia"]),
+        HubSection(names: ("Word games", "Main Kata"), games: ["wordbomb", "wordchain", "taboo", "abc"]),
+        HubSection(names: ("Bluff & Strategy", "Bluff & Strategi"), games: ["impostor", "spy", "werewolf", "twolies"]),
+        HubSection(names: ("Just for fun", "Seru-seruan"), games: ["mostlikelyto", "truthordare", "kategorikilat", "roulette"]),
+    ]
+    static let order = all.flatMap(\.games)
+}
+
 struct GameCard: View {
     let game: GameDefinition
+    var isNew = false
     @Environment(\.horizontalSizeClass) private var sizeClass
 
     var body: some View {
@@ -196,6 +232,19 @@ struct GameCard: View {
                 RoundedRectangle(cornerRadius: 22).stroke(HuddleColors.cardBorder, lineWidth: 1.5)
             }
         )
+        .overlay(alignment: .topTrailing) {
+            if isNew {
+                Text(L("NEW", "BARU"))
+                    .font(HuddleFont.display(11))
+                    .tracking(1)
+                    .foregroundColor(HuddleColors.textPrimary)
+                    .padding(.horizontal, 8)
+                    .padding(.vertical, 3)
+                    .background(HuddleColors.gold)
+                    .clipShape(Capsule())
+                    .padding(10)
+            }
+        }
         .shadow(color: HuddleColors.shadow, radius: 8, x: 0, y: 3)
         .accessibilityElement(children: .combine)
     }

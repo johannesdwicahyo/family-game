@@ -17,7 +17,7 @@ class PlayThroughTests: XCTestCase {
         app = XCUIApplication()
         app.launchArguments = ["-huddle_language", lang, "-screen", "hub",
                                "-huddle_player_names", "(" + players.joined(separator: ",") + ")",
-                               "-sound", "NO"] + extra
+                               "-sound", "NO", "-huddle_played_new", "none"] + extra
         app.launch()
     }
 
@@ -50,9 +50,14 @@ class PlayThroughTests: XCTestCase {
     }
 
     func open(_ gameName: String) {
+        // The hub is a lazy, sectioned grid: scroll until the card is built and on screen.
         let card = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", gameName)).firstMatch
-        XCTAssertTrue(card.waitForExistence(timeout: 5), "card \(gameName)")
-        scrollTo(card)
+        var tries = 0
+        while !(card.waitForExistence(timeout: 1) && card.isHittable) && tries < 10 {
+            app.swipeUp(velocity: .slow)
+            tries += 1
+        }
+        XCTAssertTrue(card.exists, "card \(gameName)")
         card.tap()
     }
 

@@ -16,6 +16,9 @@ struct GameDefinition: Identifiable, Sendable {
 
     static func find(_ id: String) -> GameDefinition { allGames.first { $0.id == id }! }
 
+    /// Added in 1.1: tagged NEW on the hub until first opened.
+    static let newGames: Set<String> = ["werewolf", "taboo", "charades", "abc", "kategorikilat", "trivia", "truthordare"]
+
     static let allGames: [GameDefinition] = [
         GameDefinition(id: "impostor", names: ("Impostor", "Impostor"),
                        blurbs: ("Find who got a different word", "Cari siapa yang katanya beda"),
