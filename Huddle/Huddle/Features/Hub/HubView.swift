@@ -24,10 +24,8 @@ struct HubView: View {
     @State private var showSettings = false
     @State private var games = Games()
     @State private var path: [String] = []
-    @State private var appeared = false
     /// Comma-separated ids of the new games already opened, so their NEW tag goes away.
     @AppStorage("huddle_played_new") private var playedNew = ""
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.horizontalSizeClass) private var sizeClass
     private var wide: Bool { sizeClass == .regular }
     private func isNew(_ id: String) -> Bool {
@@ -51,14 +49,10 @@ struct HubView: View {
                                 .padding(.leading, 4)
                             LazyVGrid(columns: columns, spacing: 12) {
                                 ForEach(section.games, id: \.self) { id in
-                                    let index = HubSection.order.firstIndex(of: id) ?? 0
                                     NavigationLink(value: id) {
                                         GameCard(game: GameDefinition.find(id), isNew: isNew(id))
                                     }
                                     .buttonStyle(GlowButtonStyle())
-                                    .opacity(appeared ? 1 : 0)
-                                    .offset(y: appeared || reduceMotion ? 0 : 20)
-                                    .animation(reduceMotion ? .easeOut(duration: 0.2) : .spring(duration: 0.5).delay(Double(index) * 0.04), value: appeared)
                                 }
                             }
                         }
@@ -71,7 +65,6 @@ struct HubView: View {
             }
             .safeAreaInset(edge: .bottom, spacing: 0) { AdBanner() }
             .background(HubBackground().ignoresSafeArea())
-            .onAppear { appeared = true }
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button { showSettings = true } label: {
