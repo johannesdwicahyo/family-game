@@ -21,8 +21,6 @@ struct HubView: View {
     @State private var showSettings = false
     @State private var games = Games()
     @State private var path: [String] = []
-    @State private var appeared = false
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.horizontalSizeClass) private var sizeClass
     private var wide: Bool { sizeClass == .regular }
     private var columns: [GridItem] {
@@ -35,14 +33,11 @@ struct HubView: View {
                 VStack(spacing: 16) {
                     header
                     LazyVGrid(columns: columns, spacing: 12) {
-                        ForEach(Array(GameDefinition.allGames.enumerated()), id: \.element.id) { index, game in
+                        ForEach(GameDefinition.allGames) { game in
                             NavigationLink(value: game.id) {
                                 GameCard(game: game)
                             }
                             .buttonStyle(GlowButtonStyle())
-                            .opacity(appeared ? 1 : 0)
-                            .offset(y: appeared || reduceMotion ? 0 : 20)
-                            .animation(reduceMotion ? .easeOut(duration: 0.2) : .spring(duration: 0.5).delay(Double(index) * 0.04), value: appeared)
                         }
                     }
                     .padding(.horizontal, 16)
@@ -52,7 +47,6 @@ struct HubView: View {
             }
             .safeAreaInset(edge: .bottom, spacing: 0) { AdBanner() }
             .background(HubBackground().ignoresSafeArea())
-            .onAppear { appeared = true }
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button { showSettings = true } label: {
